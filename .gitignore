@@ -1,0 +1,13 @@
+# Carpetas de compilación
+build/
+cmake-build-*/
+
+# Ejecutables y objetos compilados
+*.o
+*.obj
+*.exe
+*.out
+
+# Archivos de datos locales de la base de datos
+*.log
+*.db
